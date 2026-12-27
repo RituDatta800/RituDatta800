@@ -2,13 +2,13 @@
 
 # Hi there, I'm Ritu Datta 👋
 
-**CSE Undergraduate | Aspiring Biotechnology & Bioinformatics Researcher | Community Manager**
+**CSE Undergraduate | Aspiring Cybersecurity & Bioinformatics Researcher | Community Manager UIUDH**
 
-*Bridging Computer Science, Data Analytics, and Life Sciences to solve real-world biological challenges.*
+*Bridging Computer Science, Data Analytics, AI, and Life Sciences to solve real-world challenges.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![Location](https://img.shields.io/badge/Location-Dhaka,_Bangladesh-006A4E?style=flat-square)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritu-datta-013473418)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ritudatta800@gmail.com)
+[![Location](https://img.shields.io/badge/Location-Dhaka,_Bangladesh-006A4E?style=flat-square)](https://github.com/RituDatta800)
 
 </div>
 
@@ -16,14 +16,18 @@
 
 ### 🧬 About Me
 
-I am a **Computer Science and Engineering (CSE)** student at **United International University (UIU)** in Dhaka, Bangladesh, with a deep passion for transitioning computational methods into **Biotechnology and Bioinformatics**.
+I am a dedicated **Computer Science and Engineering (CSE)** student at **United International University (UIU)** in Dhaka, Bangladesh, with a strong academic record (strong CGPA) and a passion for research and continuous learning.
 
-My goal is to pursue **graduate studies (M.Sc. & Ph.D.) and research** at the intersection of **data science, computational biology, and biomedical applications**—leveraging algorithms, statistical modeling, and full-stack software engineering to accelerate biological discovery and healthcare innovation.
+My goal is to pursue **graduate studies (M.Sc. & Ph.D.) and research** in **Cybersecurity and Bioinformatics**—leveraging algorithms, AI, statistical modeling, and full-stack software engineering to build secure systems and accelerate biological discovery.
 
-- 🎓 **Education:** B.Sc. in Computer Science and Engineering, United International University (UIU)
-- 🔬 **Research Focus:** Biotechnology, Bioinformatics, Biomedical Data Analytics, Computational Modeling
-- 🌟 **Leadership:** Campus Ambassador at UIU | Community Manager at **UIU Developers Hub** *(former HR Coordinator)*
-- 🏆 **Recognition:** 1st Runners-up — *RETO 2024 Business Simulation Challenge* (Mexico)
+- 🎓 **Education:** B.Sc. in Computer Science and Engineering, United International University (UIU) — *Dedicated student with a strong CGPA*
+- 🔬 **Research Focus:** Bioinformatics, Data Analytics, AI
+- 🌟 **Leadership:** Campus Ambassador at UIU | Community Manager at **UIU Developers Hub**
+- 🏆 **Recognition:**
+  - Winner — *Civil War* (UIU Developers Hub)
+  - Judges' Special Award — *UIU Hackday*
+  - Finalist — *NASA Space Apps Challenge*
+  - Finalist — *AI Builders Congress*
 
 ---
 
@@ -46,7 +50,6 @@ My goal is to pursue **graduate studies (M.Sc. & Ph.D.) and research** at the in
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Data Analysis, Research & Design**
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX_(Overleaf)-008080?style=flat-square&logo=latex&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=flat-square&logo=google&logoColor=white)
@@ -55,20 +58,14 @@ My goal is to pursue **graduate studies (M.Sc. & Ph.D.) and research** at the in
 
 ### 🚀 Highlighted Projects & Hackathons
 
-- **🌌 NASA Space Apps Challenge — SPHEREx & Planet X Workflow**
+- **🌌 NASA Space Apps Challenge — SPHEREx & Planet X Workflow** *(Finalist)*
   Compiled technical documentation and multi-band infrared data processing workflows for astronomical motion-tracking—building transferable pipelines for high-dimensional scientific datasets.
 
-- **⚡ BUP CSE Fest Hackathon — Smart Energy Optimization**
-  Architected an API-based campus electricity cost optimization system balancing grid power, solar generation, and battery storage.
-
 - **🛡️ CRCA Web Platform & Financial Cyber Drill System**
-  Developed the *Center for Cyber Range & Cybersecurity Assessment (CRCA)* platform at UIU's Dept. of CSE (`Next.js 16`, `TypeScript`, `React 19`, `Tailwind CSS v4`) and designed inter-bank SOC drill simulations.
+  Developed the *Center for Cyber Range & Cybersecurity Assessment (CRCA)* platform at UIU's Dept. of CSE and designed inter-bank SOC drill simulations.
 
-- **🏠 UIU Student Housing & Roommate Matcher (Prototype)**
-  Designed a university-verified platform prototype for student accommodation across Dhaka with landlord reviews and preference-based matching.
-
-- **🦁 ZooManagementApp**
-  Built a Java Swing desktop application demonstrating object-oriented inheritance, polymorphism, and interface-driven design.
+- **🤖 SkillMirror — AI Builders Congress** *(Finalist)*
+  Developed an AI-powered and Computer vision module project built for the *AI Builders Congress* hackathon.
 
 ---
 
@@ -90,5 +87,5 @@ My goal is to pursue **graduate studies (M.Sc. & Ph.D.) and research** at the in
 ---
 
 <div align="center">
-  <sub>Open to research collaborations, biotechnology & bioinformatics projects, and hackathon teams.</sub>
+  <sub>Open to research collaborations, cybersecurity & bioinformatics projects, and hackathon teams.</sub>
 </div>
